@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyCollection</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Meu album</div>
+    <div class="stats">
+      <span>Total: <strong id="statTotal">0</strong></span>
+      <span>Repetidos: <strong id="statDup">0</strong></span>
+      <span>Únicos: <strong id="statUnique">0</strong></span>
+    </div>
+  </header>
+
+  <main>
+    <aside class="form-box">
+      <h2>Adicionar item</h2>
+
+      <label>Nome</label>
+      <input type="text" id="inputName" placeholder="Ex: Charizard Holo">
+
+      <label>URL da imagem</label>
+      <input type="url" id="inputImg" placeholder="https://...">
+
+      <label>Raridade</label>
+      <select id="inputRarity">
+        <option>Comum</option>
+        <option>Raro</option>
+        <option>Épico</option>
+        <option>Lendário</option>
+      </select>
+
+      <label class="check-label">
+        <input type="checkbox" id="inputRepeat"> Repetido
+      </label>
+
+      <button id="btnAdd">Adicionar</button>
+    </aside>
+
+    <section class="right">
+      <input type="text" id="searchInput" placeholder="🔍  Buscar...">
+      <div id="grid"></div>
+    </section>
+  </main>
+
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
